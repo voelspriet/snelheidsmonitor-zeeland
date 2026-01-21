@@ -1,0 +1,67 @@
+
+================================================================================
+SNELHEIDSMONITOR ZEELAND - MAANDRAPPORT
+Datum: 2026-01-21
+© 2026 Henk van Ess - www.digitaldigging.org
+================================================================================
+
+SAMENVATTING
+------------
+Meetpunten geanalyseerd: 81
+Meetpunten met V85 > limiet: 63 (78%)
+Gemiddelde overschrijding: +3.8 km/h
+
+
+================================================================================
+⚡ ALERTS (22)
+================================================================================
+
+🟡 NIEUWE PROBLEEMWEGEN:
+   • Nieuwe meting N254 Sloeweg Noord, Ritthem: V85=114 km/h (limiet 100, +14 km/h)
+   • Nieuwe meting A256 Deltaweg (rechts), Goes: V85=112 km/h (limiet 100, +12 km/h)
+   • Nieuwe meting N252 Westkade, Sas van Gent: V85=90.9 km/h (limiet 80, +11 km/h)
+   • Nieuwe meting A256 Deltaweg (links), Goes: V85=114.5 km/h (limiet 100, +14 km/h)
+   • Nieuwe meting N62 Tractaatweg, Sluiskil: V85=113 km/h (limiet 100, +13 km/h)
+   • Nieuwe meting N666 Bernhardweg Oost, 's-Gravenpolder: V85=96 km/h (limiet 80, +16 km/h)
+   • Nieuwe meting N286 Nieuwe Postweg, Tholen: V85=92 km/h (limiet 80, +12 km/h)
+   • Nieuwe meting N62 Sloeweg, Lewedorp: V85=114 km/h (limiet 100, +14 km/h)
+   • Nieuwe meting N62 Westerscheldetunnelweg, Sluiskil: V85=110 km/h (limiet 100, +10 km/h)
+   • Nieuwe meting N252 Westelijke Kanaalweg, Sluiskil: V85=95 km/h (limiet 80, +15 km/h)
+   • Nieuwe meting N286 Poortvlietsedijk, Poortvliet: V85=105.1 km/h (limiet 80, +25 km/h)
+   • Nieuwe meting N289 Oude Rykswg, Krabbendijke: V85=91 km/h (limiet 80, +11 km/h)
+   • Nieuwe meting N289 Rijksweg, Schore: V85=92.9 km/h (limiet 80, +13 km/h)
+   • Nieuwe meting N289 Rijksweg, Kapelle: V85=92 km/h (limiet 80, +12 km/h)
+   • Nieuwe meting N290 Rondweg Terhole, Terhole: V85=91 km/h (limiet 80, +11 km/h)
+   • Nieuwe meting N673 Zanddijk, Yerseke: V85=75.9 km/h (limiet 60, +16 km/h)
+   • Nieuwe meting N290 Provincialeweg, Terhole: V85=93.5 km/h (limiet 80, +14 km/h)
+   • Nieuwe meting N290 Guido Gezellestraat, Terneuzen: V85=95 km/h (limiet 80, +15 km/h)
+   • Nieuwe meting N653 Delingsdijk, Kerkwerve: V85=95 km/h (limiet 80, +15 km/h)
+   • Nieuwe meting N662 Ritthemsestraat, Ritthem: V85=92.9 km/h (limiet 80, +13 km/h)
+   • Nieuwe meting N665 Nieuwe Rijksweg, 's-Heer Arendskerke: V85=94 km/h (limiet 80, +14 km/h)
+   • Nieuwe meting N666 Bernhardweg Oost, 's-Gravenpolder: V85=91 km/h (limiet 80, +11 km/h)
+
+================================================================================
+TOP 10 HARDRIJDERSWEGEN
+================================================================================
+Rang  Weg      Locatie                             Limiet   V85      +km/h   
+--------------------------------------------------------------------------------
+1     N286     Poortvlietsedijk, Poortvliet        80       105      +25     
+2     N666     Bernhardweg Oost, 's-Gravenpolder   80       96       +16     
+3     N673     Zanddijk, Yerseke                   60       76       +16     
+4     N252     Westelijke Kanaalweg, Sluiskil      80       95       +15     
+5     N290     Guido Gezellestraat, Terneuzen      80       95       +15     
+6     N653     Delingsdijk, Kerkwerve              80       95       +15     
+7     A256     Deltaweg (links), Goes              100      114      +14     
+8     N254     Sloeweg Noord, Ritthem              100      114      +14     
+9     N62      Sloeweg, Lewedorp                   100      114      +14     
+10    N665     Nieuwe Rijksweg, 's-Heer Arendskerk 80       94       +14     
+
+================================================================================
+BRONVERMELDING
+================================================================================
+Data: NDW (Nederlandse Databank Wegverkeer) via Dataportaal Zeeland
+URL: https://dataportaal.zeeland.nl
+Licentie: CC0 1.0 - vrij te gebruiken
+
+Gegenereerd door: Snelheidsmonitor Zeeland
+================================================================================
